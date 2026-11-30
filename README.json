@@ -47,7 +47,7 @@
             "open_issues": 37,
             "owner": "Bedrock-OSS",
             "repo": "bedrock-wiki",
-            "stars": 314,
+            "stars": 313,
             "topics": [
               "bedrock-addons",
               "bedrock-edition",
@@ -92,8 +92,8 @@
             "id": 458944145,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-23T23:07:00Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-30T08:01:11Z",
+            "open_issues": 5,
             "owner": "JaylyDev",
             "repo": "ScriptAPI",
             "stars": 180,
@@ -273,10 +273,10 @@
             "language": "CMake",
             "license": "GPL-3.0",
             "last_commit": "2026-10-29T18:48:43Z",
-            "open_issues": 1235,
+            "open_issues": 1234,
             "owner": "minecraft-linux",
             "repo": "mcpelauncher-manifest",
-            "stars": 1727,
+            "stars": 1728,
             "topics": [
               "bedrock",
               "launcher",
@@ -447,7 +447,7 @@
                 "id": 159194493,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T00:34:39Z",
+                "last_commit": "2026-11-29T21:14:05Z",
                 "open_issues": 18,
                 "owner": "CloudburstMC",
                 "repo": "Protocol",
@@ -614,11 +614,11 @@
                 "id": 195856796,
                 "language": "Java",
                 "license": "MIT",
-                "last_commit": "2026-11-29T15:46:46Z",
-                "open_issues": 348,
+                "last_commit": "2026-11-30T17:08:21Z",
+                "open_issues": 351,
                 "owner": "GeyserMC",
                 "repo": "Geyser",
-                "stars": 5985,
+                "stars": 5986,
                 "topics": [
                   "bedrock",
                   "bedrock-edition",
@@ -681,8 +681,8 @@
                 "id": 183931561,
                 "language": "Go",
                 "license": "MIT",
-                "last_commit": "2026-11-25T15:30:38Z",
-                "open_issues": 49,
+                "last_commit": "2026-11-30T15:59:25Z",
+                "open_issues": 47,
                 "owner": "Sandertv",
                 "repo": "gophertunnel",
                 "stars": 581,
@@ -746,7 +746,7 @@
                 "open_issues": 10,
                 "owner": "Paroxity",
                 "repo": "portal",
-                "stars": 107,
+                "stars": 108,
                 "topics": [
                   "minecraft",
                   "proxy"
@@ -791,7 +791,7 @@
                 "open_issues": 20,
                 "owner": "iTXTech",
                 "repo": "Nemisys",
-                "stars": 47,
+                "stars": 48,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:12:55.827Z"
@@ -840,7 +840,7 @@
                 "open_issues": 453,
                 "owner": "pmmp",
                 "repo": "PocketMine-MP",
-                "stars": 3574,
+                "stars": 3575,
                 "topics": [
                   "minecraft",
                   "minecraft-server",
@@ -865,11 +865,11 @@
                 "id": 333478800,
                 "language": "C++",
                 "license": "LGPL-3.0",
-                "last_commit": "2026-11-28T15:19:14Z",
+                "last_commit": "2026-11-30T14:23:47Z",
                 "open_issues": 4,
                 "owner": "LiteLDev",
                 "repo": "LeviLamina",
-                "stars": 1741,
+                "stars": 1743,
                 "topics": [
                   "bedrock-dedicated-server",
                   "liteloaderbds",
@@ -899,7 +899,7 @@
                 "open_issues": 23,
                 "owner": "NiclasOlofsson",
                 "repo": "MiNET",
-                "stars": 878,
+                "stars": 879,
                 "topics": [
                   "c-sharp",
                   "csharp",
@@ -928,7 +928,7 @@
                 "open_issues": 182,
                 "owner": "df-mc",
                 "repo": "dragonfly",
-                "stars": 862,
+                "stars": 863,
                 "topics": [
                   "bedrock-edition",
                   "df-mc",
@@ -960,7 +960,7 @@
                 "open_issues": 171,
                 "owner": "Nukkit",
                 "repo": "Nukkit",
-                "stars": 835,
+                "stars": 836,
                 "topics": [
                   "minecraft",
                   "nukkit"
@@ -984,7 +984,7 @@
                 "open_issues": 16,
                 "owner": "bdsx",
                 "repo": "bdsx",
-                "stars": 488,
+                "stars": 489,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:12:55.827Z"
@@ -1005,7 +1005,7 @@
                 "open_issues": 33,
                 "owner": "iTXTech",
                 "repo": "Genisys",
-                "stars": 438,
+                "stars": 439,
                 "topics": [
                   "mcpe",
                   "minecraft",
@@ -1026,11 +1026,11 @@
                 "id": 276338764,
                 "language": "TypeScript",
                 "license": "MIT",
-                "last_commit": "2026-11-29T17:06:24Z",
-                "open_issues": 107,
+                "last_commit": "2026-11-30T21:20:48Z",
+                "open_issues": 119,
                 "owner": "JSPrismarine",
                 "repo": "JSPrismarine",
-                "stars": 320,
+                "stars": 321,
                 "topics": [
                   "javascript",
                   "mcbe",
@@ -1068,7 +1068,7 @@
                 "open_issues": 88,
                 "owner": "Hydreon",
                 "repo": "Steadfast2",
-                "stars": 270,
+                "stars": 271,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:12:55.827Z"
@@ -1115,7 +1115,7 @@
                 "open_issues": 62,
                 "owner": "gomint",
                 "repo": "gomint",
-                "stars": 238,
+                "stars": 239,
                 "topics": [
                   "bedrock",
                   "edition",
@@ -1170,7 +1170,7 @@
                 "open_issues": 0,
                 "owner": "ClearSkyTeam",
                 "repo": "ClearSky",
-                "stars": 115,
+                "stars": 116,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:12:55.827Z"
@@ -1191,7 +1191,7 @@
                 "open_issues": 20,
                 "owner": "voxelwind",
                 "repo": "voxelwind",
-                "stars": 101,
+                "stars": 102,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:12:55.827Z"
@@ -1262,7 +1262,7 @@
                 "open_issues": 4,
                 "owner": "Podrum",
                 "repo": "Podrum",
-                "stars": 58,
+                "stars": 59,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:12:55.827Z"
@@ -1283,7 +1283,7 @@
                 "open_issues": 0,
                 "owner": "LiteLDev",
                 "repo": "LiteLoaderBDS",
-                "stars": 53,
+                "stars": 54,
                 "topics": []
               },
               "first_seen": "2026-08-28T21:12:55.827Z"
@@ -1355,11 +1355,11 @@
                 "id": 1189028253,
                 "language": "Go",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T18:40:31Z",
+                "last_commit": "2026-11-30T16:34:30Z",
                 "open_issues": 8,
                 "owner": "fclairamb",
                 "repo": "solidping",
-                "stars": 69,
+                "stars": 73,
                 "topics": [
                   "alerting",
                   "devops",
@@ -1503,10 +1503,10 @@
                 "language": "C++",
                 "license": null,
                 "last_commit": "2026-11-20T16:19:42Z",
-                "open_issues": 2078,
+                "open_issues": 2080,
                 "owner": "aseprite",
                 "repo": "aseprite",
-                "stars": 41235,
+                "stars": 41260,
                 "topics": [
                   "animated-sprites",
                   "animation",
@@ -1539,11 +1539,11 @@
                 "id": 93747383,
                 "language": "JavaScript",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T22:16:40Z",
-                "open_issues": 675,
+                "last_commit": "2026-11-30T22:57:15Z",
+                "open_issues": 674,
                 "owner": "JannisX11",
                 "repo": "blockbench",
-                "stars": 6268,
+                "stars": 6275,
                 "topics": [
                   "3d",
                   "blockbench",
@@ -2204,7 +2204,7 @@
             "open_issues": 172,
             "owner": "mcedit",
             "repo": "mcedit2",
-            "stars": 763,
+            "stars": 764,
             "topics": []
           },
           "first_seen": "2026-08-28T21:12:55.827Z"
@@ -2283,7 +2283,7 @@
             "open_issues": 3,
             "owner": "protolambda",
             "repo": "blocktopograph",
-            "stars": 127,
+            "stars": 128,
             "topics": []
           },
           "first_seen": "2026-08-28T21:12:55.827Z"
@@ -2314,7 +2314,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:48:58.034Z",
+    "last_updated": "2026-11-30T23:31:13.422Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Minecraft Bedrock plugin, tool and software.",
@@ -2323,7 +2323,7 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-11-04T08:53:43Z",
-      "open_issues": 7,
+      "open_issues": 8,
       "owner": "CAIMEOX",
       "repo": "awesome-minecraft-bedrock",
       "stars": 78,

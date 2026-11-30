@@ -27,9 +27,9 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 ## Documentation
 
 * [Bedrock Unicode Characters](https://github.com/TwistedAsylumMC/bedrock-unicode-characters.git) ⭐ 329 | 🐛 1 | 📅 2023-11-04 - Minecraft:Bedrock Edition Unicode characters
-* [Bedrock Wiki](https://github.com/Bedrock-OSS/bedrock-wiki) ⭐ 314 | 🐛 37 | 📅 2026-11-25 - Rewrite of the Bedrock Wiki.
+* [Bedrock Wiki](https://github.com/Bedrock-OSS/bedrock-wiki) ⭐ 313 | 🐛 37 | 📅 2026-11-25 - Rewrite of the Bedrock Wiki.
 * [minecraft-creator](https://github.com/MicrosoftDocs/minecraft-creator) ⭐ 265 | 🐛 144 | 🌐 JavaScript | 📅 2026-11-19 - The repository for Minecraft Bedrock documentation.
-* [ScriptAPI](https://github.com/JaylyDev/ScriptAPI.git) ⭐ 180 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-23 - Community Driven Scripts for Minecraft's Scripting
+* [ScriptAPI](https://github.com/JaylyDev/ScriptAPI.git) ⭐ 180 | 🐛 5 | 🌐 JavaScript | 📅 2026-11-30 - Community Driven Scripts for Minecraft's Scripting
 * [Bedrock-docs](https://github.com/MisteFr/minecraft-bedrock-documentation.git) ⭐ 80 | 🐛 0 | 📅 2021-03-10 - Automatically generated protocol documentation, symbols list and entity ids list for Minecraft Bedrock Edition posted once a release or a beta is released.
 * [PEWS-API](https://github.com/jocopa3/PEWS-API.git) ⭐ 37 | 🐛 6 | 🌐 Java | 📅 2017-04-13 - A Java Websocket Server API implementation for the Pocket, Windows 10, and Education Editions of Minecraft.
 * [Mcpe-docs](https://github.com/lukeeey/mcpe-docs) ⚠️ Archived - Minecraft: Bedrock Edition Documenation
@@ -42,7 +42,7 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 
 ## Launcher
 
-* [MCPELauncher](https://github.com/minecraft-linux/mcpelauncher-manifest.git) ⭐ 1,727 | 🐛 1,235 | 🌐 CMake | 📅 2026-10-29 - The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.
+* [MCPELauncher](https://github.com/minecraft-linux/mcpelauncher-manifest.git) ⭐ 1,728 | 🐛 1,234 | 🌐 CMake | 📅 2026-10-29 - The main repository for the Linux and Mac OS Bedrock edition Minecraft launcher.
 * [Mc-w10-version-launcher](https://github.com/MCMrARM/mc-w10-version-launcher.git) ⭐ 1,065 | 🐛 98 | 🌐 C++ | 📅 2026-06-19 - Windows 10 Multi-Version launcher.
 * [BlockLauncher](https://github.com/zhuowei/MCPELauncher) ⚠️ Archived - Source code for BlockLauncher, a launcher that patches Minecraft for Android.
 * [ModdedPE](https://github.com/TimScriptov/ModdedPE.git) ⭐ 64 | 🐛 4 | 🌐 Java | 📅 2025-10-16 - ModdedPE is a launcher which allows you to open Minecraft PE and load NMods. ModdedPE can also be used as a library for your project.
@@ -64,35 +64,35 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 
 ### Proxy
 
-* [Geyser](https://github.com/GeyserMC/Geyser.git) ⭐ 5,985 | 🐛 348 | 🌐 Java | 📅 2026-11-29 - A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock edition.
+* [Geyser](https://github.com/GeyserMC/Geyser.git) ⭐ 5,986 | 🐛 351 | 🌐 Java | 📅 2026-11-30 - A bridge/proxy allowing you to connect to Minecraft: Java Edition servers with Minecraft: Bedrock edition.
 * [DragonProxy](https://github.com/DragonetMC/DragonProxy.git) ⚠️ Archived - A proxy to allow Minecraft: Bedrock clients to connect to Minecraft: Java Edition servers.
-* [Gophertunnel](https://github.com/Sandertv/gophertunnel.git) ⭐ 581 | 🐛 49 | 🌐 Go | 📅 2026-11-25 - A Minecraft library containing packages to create clients, servers, proxies and other tools, and a proxy implementation using them.
+* [Gophertunnel](https://github.com/Sandertv/gophertunnel.git) ⭐ 581 | 🐛 47 | 🌐 Go | 📅 2026-11-30 - A Minecraft library containing packages to create clients, servers, proxies and other tools, and a proxy implementation using them.
 * [WatchDog](https://github.com/yesdog/Waterdog.git) ⚠️ Archived - Waterdog, a Yesdog fork of Waterfall/BungeeCord that adds Bedrock support.
 * [Portal](https://github.com/Paroxity/portal.git) ⚠️ Archived - A lightweight transfer proxy written in Go for Minecraft: Bedrock Edition.
 * [MCPE-Proxy](https://github.com/brandon15811/Minecraft-PE-Proxy.git) ⭐ 51 | 🐛 4 | 🌐 JavaScript | 📅 2013-08-25 - Proxy for Minecraft Pocket Edition to connect to internet servers without app modification.
-* [Nemisys](https://github.com/iTXTech/Nemisys.git) ⭐ 47 | 🐛 20 | 🌐 Java | 📅 2022-12-14 - The Java implementation of standard Synapse Proxy Protocol.
+* [Nemisys](https://github.com/iTXTech/Nemisys.git) ⭐ 48 | 🐛 20 | 🌐 Java | 📅 2022-12-14 - The Java implementation of standard Synapse Proxy Protocol.
 * [MCMU](https://github.com/Fancyflame/MCMU.git) ⭐ 9 | 🐛 0 | 🌐 JavaScript | 📅 2020-04-08 - A multiplayer proxy for Minecraft based on nodejs (MineCraft MUltiplayer)
 * [ProxProx](https://github.com/GoMint/ProxProx.git) - Proxy for MC:PE Networks
 
 ### Server
 
 * [Pocket Mine](https://github.com/pmmp/PocketMine-MP.git) ⚠️ Archived - A server software for Minecraft: Bedrock Edition in PHP.
-* [LeviLamina](https://github.com/LiteLDev/LeviLamina) ⭐ 1,741 | 🐛 4 | 🌐 C++ | 📅 2026-11-28 - A lightweight, modular and versatile mod loader for Minecraft Bedrock Edition, formerly known as LiteLoaderBDS
-* [MiNET](https://github.com/NiclasOlofsson/MiNET.git) ⭐ 878 | 🐛 23 | 🌐 C# | 📅 2026-10-21 - A (not so) basic Minecraft Pocket Edition server written in C#.
-* [DragonFly](https://github.com/df-mc/dragonfly.git) ⭐ 862 | 🐛 182 | 🌐 Go | 📅 2026-11-07 - Minecraft (Bedrock Edition) server software written in Go.
+* [LeviLamina](https://github.com/LiteLDev/LeviLamina) ⭐ 1,743 | 🐛 4 | 🌐 C++ | 📅 2026-11-30 - A lightweight, modular and versatile mod loader for Minecraft Bedrock Edition, formerly known as LiteLoaderBDS
+* [MiNET](https://github.com/NiclasOlofsson/MiNET.git) ⭐ 879 | 🐛 23 | 🌐 C# | 📅 2026-10-21 - A (not so) basic Minecraft Pocket Edition server written in C#.
+* [DragonFly](https://github.com/df-mc/dragonfly.git) ⭐ 863 | 🐛 182 | 🌐 Go | 📅 2026-11-07 - Minecraft (Bedrock Edition) server software written in Go.
 * [Nukkit](https://github.com/Nukkit/Nukkit.git) ⚠️ Archived - Nukkit is a Nuclear-Powered Server Software For Minecraft: Pocket Edition .
 * [BDSX](https://github.com/bdsx/bdsx.git) ⚠️ Archived - BDSX: Minecraft Bedrock Dedicated Server + node.js!
 * [Genisys](https://github.com/iTXTech/Genisys.git) ⚠️ Archived - Feature-rich server software for Minecraft: Pocket Edition & Windows 10 Edition Beta.
-* [JSPrismarine](https://github.com/HerryYT/JSPrismarine.git) ⭐ 320 | 🐛 107 | 🌐 TypeScript | 📅 2026-11-29 - Basic Minecraft Bedrock Edition software.
-* [Steadfast2](https://github.com/Hydreon/Steadfast2.git) ⭐ 270 | 🐛 88 | 🌐 PHP | 📅 2023-03-09 - Minecraft PE Server Software.
+* [JSPrismarine](https://github.com/HerryYT/JSPrismarine.git) ⭐ 321 | 🐛 119 | 🌐 TypeScript | 📅 2026-11-30 - Basic Minecraft Bedrock Edition software.
+* [Steadfast2](https://github.com/Hydreon/Steadfast2.git) ⭐ 271 | 🐛 88 | 🌐 PHP | 📅 2023-03-09 - Minecraft PE Server Software.
 * [Element0](https://github.com/Element-0/ElementZero.git) ⚠️ Archived - Run windows version of BDS in linux with Mod support.
-* [GoMine](https://github.com/GoMint/GoMint.git) ⭐ 238 | 🐛 62 | 🌐 Java | 📅 2026-04-09 - A new fresh Minecraft: Bedrock Edition server.
+* [GoMine](https://github.com/GoMint/GoMint.git) ⭐ 239 | 🐛 62 | 🌐 Java | 📅 2026-04-09 - A new fresh Minecraft: Bedrock Edition server.
 * [Serenity](https://github.com/SerenityJS/serenity) ⭐ 166 | 🐛 19 | 🌐 TypeScript | 📅 2026-10-17 - A Minecraft Bedrock Edition Server Software
 * [ClearSky](https://github.com/ClearSkyTeam/ClearSky.git) ⚠️ Archived - ClearSky is an fast, clean PM spoon, while having many features.
-* [Voxelwind](https://github.com/voxelwind/voxelwind.git) ⭐ 101 | 🐛 20 | 🌐 Java | 📅 2021-01-20 - The high-performance Minecraft: Pocket Edition server (in development)
+* [Voxelwind](https://github.com/voxelwind/voxelwind.git) ⭐ 102 | 🐛 20 | 🌐 Java | 📅 2021-01-20 - The high-performance Minecraft: Pocket Edition server (in development)
 * [StoneServer](https://github.com/codehz/StoneServer.git) ⚠️ Archived - A modded minecraft bedrock edition server.
 * [PocketNode](https://github.com/PocketNode/PocketNode.git) ⚠️ Archived - A server software for Minecraft: Bedrock written in Node.js.
-* [Podrum](https://github.com/Podrum/Podrum.git) ⭐ 58 | 🐛 4 | 🌐 C | 📅 2022-05-06 - A minecraft (bedrock) server software written in python (3.X).
+* [Podrum](https://github.com/Podrum/Podrum.git) ⭐ 59 | 🐛 4 | 🌐 C | 📅 2022-05-06 - A minecraft (bedrock) server software written in python (3.X).
 * [LiteLoader](https://github.com/LiteLDev/LiteLoaderBDS) ⚠️ Archived - An epoch-making cross-language plugin loader for Minecraft Bedrock Dedicated Server (BDS).
 * [ElementZeroR](https://github.com/Element-0/ElementZeroR.git) ⭐ 36 | 🐛 1 | 🌐 PowerShell | 📅 2021-02-13 - ElementZero, but re-designed (WIP)
 * [NumerousAlpaca](https://github.com/PrismarineJS/numerous-alpaca.git) ⭐ 32 | 🐛 10 | 🌐 JavaScript | 📅 2026-10-06 - A Minecraft Bedrock Edition server in JavaScript.
@@ -102,7 +102,7 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 
 ### General
 
-* [SolidPing](https://github.com/fclairamb/solidping) ⭐ 69 | 🐛 8 | 🌐 Go | 📅 2026-11-29 - Self-hosted uptime monitoring with a Minecraft check that pings Bedrock (and Java) servers and alerts on downtime or low player count.
+* [SolidPing](https://github.com/fclairamb/solidping) ⭐ 73 | 🐛 8 | 🌐 Go | 📅 2026-11-30 - Self-hosted uptime monitoring with a Minecraft check that pings Bedrock (and Java) servers and alerts on downtime or low player count.
 * [MCBE Essentials](https://github.com/MCBE-Essentials/mcbe-essentials.github.io) ⭐ 42 | 🐛 2 | 🌐 JavaScript | 📅 2026-11-28 - MCBE Essentials is a collection of tools for Minecraft Bedrock Edition developers intended to make life easierh
 * [SuitcaseJS](https://github.com/TBroz15/SuitcaseJS) ⚠️ Archived - State of the art Minecraft Bedrock Behavior and Resource Pack Compiler.
 * [Golem](https://github.com/achedon12/golem) ⭐ 2 | 🐛 2 | 🌐 PHP | 📅 2026-11-01 - Integration testing for PocketMine-MP plugins: boots a real server, spawns simulated players and checks what they see, locally or in GitHub Actions.
@@ -111,8 +111,8 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 
 ### Resource Pack Authoring
 
-* [Aseprite](https://github.com/aseprite/aseprite.git) ⭐ 41,235 | 🐛 2,078 | 🌐 C++ | 📅 2026-11-20 - Animated sprite editor & pixel art tool (Windows, macOS, Linux)
-* [Blockbench](https://github.com/JannisX11/blockbench.git) ⭐ 6,268 | 🐛 675 | 🌐 JavaScript | 📅 2026-11-28 - A boxy 3D model editor
+* [Aseprite](https://github.com/aseprite/aseprite.git) ⭐ 41,260 | 🐛 2,080 | 🌐 C++ | 📅 2026-11-20 - Animated sprite editor & pixel art tool (Windows, macOS, Linux)
+* [Blockbench](https://github.com/JannisX11/blockbench.git) ⭐ 6,275 | 🐛 674 | 🌐 JavaScript | 📅 2026-11-30 - A boxy 3D model editor
 * [Skinview3d](https://github.com/bs-community/skinview3d.git) ⭐ 751 | 🐛 17 | 🌐 TypeScript | 📅 2026-11-25 - Three.js powered Minecraft skin viewer.
 * [Snowstorm](https://github.com/JannisX11/snowstorm) ⭐ 251 | 🐛 24 | 🌐 Vue | 📅 2026-11-21 - Minecraft Bedrock Particle Generator
 * [McUnicodeFontTextureGeneratorOnline](https://github.com/codehz/minecraft-unicode-font-texture-generator-online.git) ⭐ 66 | 🐛 5 | 🌐 HTML | 📅 2022-08-01 - minecraft unicode font texture generator online(Static Web Page).
@@ -150,7 +150,7 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 
 ## Visualization
 
-* [Mcedit2](https://github.com/mcedit/mcedit2.git) ⭐ 763 | 🐛 172 | 🌐 Python | 📅 2022-05-07 - MCEdit 2.0 - World Editor for Minecraft.
+* [Mcedit2](https://github.com/mcedit/mcedit2.git) ⭐ 764 | 🐛 172 | 🌐 Python | 📅 2022-05-07 - MCEdit 2.0 - World Editor for Minecraft.
 * [Papyruscs](https://github.com/mjungnickel18/papyruscs.git) ⭐ 263 | 🐛 51 | 🌐 C# | 📅 2023-08-10 - PapyrusCS renders maps of Minecraft: Bedrock Edition worlds using C#, LevelDB and leaflet.
 * [McpeViz](https://github.com/Plethora777/mcpe_viz.git) ⭐ 165 | 🐛 24 | 🌐 C++ | 📅 2019-12-09 - Minecraft Pocket Edition (MCPE) World Visualization & Reporting Tool with Web App.
 * [Blocktopograph](https://github.com/protolambda/blocktopograph.git) ⚠️ Archived - Blocktopograph is a fan-made app for MCPE, it includes a top-down world viewer and a NBT editor.
@@ -159,4 +159,4 @@ To contribute, please read the [contribution guidelines](contributing.md) first.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
